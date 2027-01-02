@@ -1,120 +1,134 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LeetCode Solutions</title>
-</head>
+# 🚀 DAILY LEETCODE CODE CHALLENGE
 
-<body>
+### Building Problem-Solving Skills One Day at a Time.
 
-    <h1>🚀 LeetCode Solutions</h1>
+Welcome to my **Daily LeetCode Challenge** repository!
 
-    <p>
-        Welcome to my <strong>LeetCode Solutions</strong> repository!
-        This repository contains my solutions to LeetCode problems,
-        mainly written in <strong>C</strong>, along with algorithms,
-        explanations, and complexity analysis.
-    </p>
+This repository documents my journey of solving coding problems, strengthening Data Structures and Algorithms (DSA), and improving my problem-solving abilities through consistent practice.
 
-    <hr>
+As a Computer Science Engineering student, I'm using this repository to develop strong programming fundamentals and prepare for technical interviews and software engineering opportunities.
 
-    <h2>📌 About This Repository</h2>
+---
 
-    <ul>
-        <li>Improve my Data Structures & Algorithms (DSA) skills</li>
-        <li>Practice problem-solving regularly</li>
-        <li>Maintain a record of my LeetCode progress</li>
-        <li>Learn different algorithms and approaches</li>
-        <li>Prepare for coding interviews and placements</li>
-    </ul>
+## 🎯 Objectives
 
-    <h2>🛠️ Language</h2>
+- Solve LeetCode problems consistently.
+- Strengthen Data Structures and Algorithms.
+- Improve logical and analytical thinking.
+- Understand efficient algorithms and optimization techniques.
+- Practice multiple programming languages.
+- Analyze time and space complexity.
+- Maintain a public record of my coding progress.
 
-    <ul>
-        <li><strong>C</strong></li>
-    </ul>
+---
 
-    <h2>📂 Repository Structure</h2>
+## 💻 Programming Languages
 
-    <pre>
-LeetCode-Solutions/
+I use the following programming languages for problem-solving:
+
+| Language | Focus |
+|---|---|
+| C | Programming fundamentals and logic building |
+| C++ | Algorithms and problem-solving |
+| Java | Object-oriented programming and DSA |
+| Python | Problem-solving and algorithm implementation |
+
+---
+
+## 📚 DSA Topics Covered
+
+My learning journey focuses on the following concepts:
+
+| Category | Topics |
+|---|---|
+| Basics | Programming Fundamentals |
+| Arrays | Array Manipulation and Searching |
+| Strings | String Processing and Manipulation |
+| Searching | Linear Search, Binary Search |
+| Sorting | Sorting Algorithms |
+| Mathematics | Number Theory and Basic Mathematics |
+| Hashing | Hash Maps and Hash Sets |
+| Recursion | Recursive Problem Solving |
+| Linked Lists | Linked List Operations |
+| Stacks | Stack Operations |
+| Queues | Queue Operations |
+| Trees | Tree Traversal and Binary Trees |
+| Graphs | Graph Algorithms |
+| Dynamic Programming | Optimization Problems |
+| Bit Manipulation | Bitwise Operations |
+
+*Topics are added as I progress through my DSA learning journey.*
+
+---
+
+## 📂 Repository Structure
+
+The repository organizes coding solutions by programming language.
+
+```text
+DAILY_LEET_CODE_CHALLENGE/
 │
-├── Easy/
-│   ├── Two-Sum.c
-│   └── ...
+├── C/
+│   └── LeetCode Solutions
 │
-├── Medium/
-│   ├── 2958-Length-of-Longest-Subarray.c
-│   └── ...
+├── C++/
+│   └── LeetCode Solutions
 │
-├── Hard/
-│   └── ...
+├── Java/
+│   └── LeetCode Solutions
+│
+├── Python/
+│   └── LeetCode Solutions
 │
 └── README.md
-    </pre>
+```
 
-    <h2>📊 Progress</h2>
+---
 
-    <table border="1" cellpadding="8">
-        <tr>
-            <th>Difficulty</th>
-            <th>Solved</th>
-        </tr>
-        <tr>
-            <td>🟢 Easy</td>
-            <td>0</td>
-        </tr>
-        <tr>
-            <td>🟡 Medium</td>
-            <td>0</td>
-        </tr>
-        <tr>
-            <td>🔴 Hard</td>
-            <td>0</td>
-        </tr>
-        <tr>
-            <th>Total</th>
-            <th>0</th>
-        </tr>
-    </table>
+## 🧠 My Problem-Solving Approach
 
-    <h2>🧠 Topics Covered</h2>
+For every coding challenge, I focus on:
 
-    <ul>
-        <li>Arrays</li>
-        <li>Strings</li>
-        <li>Hash Tables</li>
-        <li>Two Pointers</li>
-        <li>Sliding Window</li>
-        <li>Sorting</li>
-        <li>Binary Search</li>
-        <li>Linked Lists</li>
-        <li>Stacks & Queues</li>
-        <li>Recursion</li>
-        <li>Trees</li>
-        <li>Graphs</li>
-        <li>Dynamic Programming</li>
-        <li>Greedy Algorithms</li>
-    </ul>
+1. **Understanding the Problem** – Identify the requirements and constraints.
+2. **Developing Logic** – Find a suitable approach.
+3. **Implementation** – Write clean and understandable code.
+4. **Optimization** – Explore more efficient solutions.
+5. **Complexity Analysis** – Understand time and space complexity.
+6. **Learning** – Identify the DSA concepts used in the problem.
 
-    <h2>🎯 Goal</h2>
+---
 
-    <p>
-        My goal is to consistently improve my DSA and problem-solving skills
-        by solving LeetCode problems and understanding the algorithm behind
-        every solution rather than simply memorizing code.
-    </p>
+## 📈 My Coding Philosophy
 
-    <blockquote>
-        <strong>Consistency &gt; Quantity.</strong>
-    </blockquote>
+> Consistency builds discipline. Practice builds confidence. Understanding builds expertise.
 
-    <hr>
+I believe that solving coding problems is not just about finding the correct answer. It is about developing the ability to think logically, understand algorithms, and write efficient code.
 
-    <p>
-        ⭐ If you find this repository useful, feel free to star it!
-    </p>
+Every problem is an opportunity to learn something new.
 
-</body>
-</html>
+---
+
+## 🔗 Connect With Me
+
+**GitHub:** [JEEVAN2008-jeeva](https://github.com/JEEVAN2008-jeeva)
+
+**Repository:** [DAILY_LEET_CODE_CHALLENGE](https://github.com/JEEVAN2008-jeeva/DAILY_LEET_CODE_CHALLENGE)
+
+**LeetCode:** [My LeetCode Profile](https://leetcode.com/)
+
+---
+
+## 🚀 What's Next?
+
+- Continue solving daily LeetCode challenges.
+- Master DSA concepts step by step.
+- Improve problem-solving efficiency.
+- Explore advanced algorithms.
+- Strengthen coding interview preparation.
+- Build a consistent and meaningful GitHub contribution history.
+
+---
+
+### ⭐ Learning Every Day. Coding Every Day. Improving Every Day.
+
+**This is not just a collection of solutions. It is a record of my growth as a programmer.**
